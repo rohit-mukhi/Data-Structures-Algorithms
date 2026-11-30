@@ -1,7 +1,7 @@
 /*
 The task of this code is fill an array with next greater elements
-It uses time complexity of 
-Space complexity is O(N) as you are required an extra array to report the answer.
+It uses time complexity of (2N)
+Space complexity is O(N) + O(N) as a stack is used as well as an answer array.
 */
 
 import java.util.Stack;
